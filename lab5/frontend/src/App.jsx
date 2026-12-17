@@ -1,3 +1,6 @@
+import MyButton from "./MyButton";
+import ProductList from "./components/ProductList";
+
 const User = () => {
   const data = {
     name: "Ramesh Mishra",
@@ -8,7 +11,7 @@ const User = () => {
 
   return (
     <>
-      <h1>Name : {data.name}</h1>
+      <h1>Name: {data.name}</h1>
       <h2>Age: {data.age}</h2>
     </>
   );
@@ -45,10 +48,7 @@ function App() {
 
   return (
     <>
-      <h1>Welcome to React</h1>
-      <User />
-      <Book name="let Us c" author="Yashwant Kanitkar" price="355" />
-      <Book {...bookData} />
+      <ProductList />
     </>
   );
 }
