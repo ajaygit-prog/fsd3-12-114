@@ -49,7 +49,7 @@ function App() {
 
   return (
     <>
-      <ProductList19 />
+      <ProductList />
     </>
   );
 }
