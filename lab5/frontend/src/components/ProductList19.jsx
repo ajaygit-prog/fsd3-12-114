@@ -1,5 +1,6 @@
-import { use } from "react";
+import { use,Suspense } from "react";
 import Product from "./Product";
+import {ErrorBoundary} from "react-error-boundary"
 
 const fetchProducts = async () => {
   const resp = await fetch("https://dummyjson.com/products");
