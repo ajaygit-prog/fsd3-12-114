@@ -1,5 +1,5 @@
 import { useActionState, useEffect, useState } from "react";
-import SubmitButton from "../components/SubmitButton";
+import SubmitButton from "./SubmitButton";
 
 const initialState = {
   success: false,
