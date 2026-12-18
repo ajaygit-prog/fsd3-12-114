@@ -1,6 +1,8 @@
 import MyButton from "./MyButton";
 import ProductList19 from "./components/ProductList19";
 import ProductList from "./components/ProductList";
+import Login19 from "./components/Login19";
+import Registration from "./components/Register";
 
 const User = () => {
   const data = {
@@ -49,7 +51,7 @@ function App() {
 
   return (
     <>
-      <ProductList19 />
+      <Registration/>
     </>
   );
 }
